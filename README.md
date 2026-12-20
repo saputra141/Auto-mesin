@@ -50,3 +50,14 @@ npm --version
 - Skrip tidak mengunduh model AI, checkpoint, atau aset berlisensi.
 - Tinjau skrip sebelum menjalankan; instalasi memerlukan internet dan ruang disk.
 - Linux installer memakai apt dan meminta sudo.
+
+
+## Gemini Video Skill + Auto Mesin renderer
+
+The repository now includes a starter Gemini Skill and an MCP renderer:
+- `gemini-skill/SKILL.md`: creative director instructions for Gemini.
+- `engine/server.py`: MCP tools `engine_status` and `render_video`.
+- `engine/Dockerfile`: container image with FFmpeg.
+- `GEMINI-CONNECTION.md`: setup and security notes.
+
+The starter renderer currently creates kinetic-typography MP4 videos from scenes. It is not yet a full AI video generator and does not yet render animated stickman/cartoon/realistic footage. The Gemini Skill cannot execute code by itself; direct control requires Gemini Connected Apps/MCP availability and a securely hosted MCP server. See the connection guide before deployment.
